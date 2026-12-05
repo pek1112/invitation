@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#173b32">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="2026·2027 자치기구 회(의)장단 이·취임식">
+  <meta property="og:description" content="2026년 12월 11일 금요일 오후 6시 · 한라아트홀">
+  <title>2026·2027 자치기구 회(의)장단 이·취임식 초대장</title>
+  <style>
+    :root {
+      --forest: #173b32;
+      --forest-deep: #102c26;
+      --sage: #8b9d87;
+      --gold: #b99a62;
+      --cream: #f6f4ec;
+      --ink: #26352e;
+      --muted: #737b70;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      padding: 24px 14px;
+      background: #e8ebe5;
+      color: var(--ink);
+      font-family: "Noto Sans KR", "Apple SD Gothic Neo", sans-serif;
+    }
+    .invite {
+      width: min(100%, 440px);
+      margin: 0 auto;
+      overflow: hidden;
+      background: var(--cream);
+      box-shadow: 0 18px 55px rgba(22, 47, 37, .15);
+    }
+    .hero {
+      position: relative;
+      padding: 48px 25px 43px;
+      text-align: center;
+      color: #f7f5ec;
+      background:
+        radial-gradient(ellipse at 50% 0%, rgba(185,154,98,.18), transparent 52%),
+        linear-gradient(145deg, var(--forest), var(--forest-deep));
+    }
+    .hero::before, .hero::after {
+      content: "";
+      position: absolute;
+      width: 120px;
+      height: 120px;
+      border: 1px solid rgba(207,190,147,.28);
+      border-radius: 50%;
+      pointer-events: none;
+    }
+    .hero::before { top: 18px; left: -82px; }
+    .hero::after { right: -82px; bottom: 12px; }
+    .eyebrow {
+      color: #d2bd91;
+      font-size: 10px;
+      letter-spacing: .34em;
+      font-weight: 600;
+    }
+    .ornament {
+      width: 48px;
+      height: 1px;
+      margin: 23px auto 25px;
+      background: var(--gold);
+    }
+    .years {
+      margin: 0 0 12px;
+      color: #d7c49a;
+      font-family: Georgia, serif;
+      font-size: 30px;
+      letter-spacing: .09em;
+    }
+    h1 {
+      margin: 0;
+      font-size: clamp(23px, 6vw, 28px);
+      font-weight: 500;
+      line-height: 1.65;
+      letter-spacing: .06em;
+      word-break: keep-all;
+    }
+    .hero-sub {
+      margin: 17px 0 0;
+      color: #d9dfd4;
+      font-size: 12px;
+      letter-spacing: .16em;
+    }
+    .body {
+      padding: 42px 27px 34px;
+      text-align: center;
+    }
+    .section-label {
+      color: #8b7954;
+      font-family: Georgia, serif;
+      font-size: 10px;
+      letter-spacing: .28em;
+    }
+    h2 {
+      margin: 12px 0 20px;
+      color: var(--forest);
+      font-size: 25px;
+      font-weight: 500;
+      letter-spacing: .12em;
+    }
+    .message {
+      margin: 0 auto;
+      color: #687269;
+      font-size: 13px;
+      line-height: 2.15;
+      word-break: keep-all;
+    }
+    .event-date {
+      margin-top: 34px;
+      color: var(--forest);
+      font-family: Georgia, serif;
+      font-size: 23px;
+      letter-spacing: .035em;
+    }
+    .event-time {
+      margin-top: 9px;
+      color: #9b8050;
+      font-family: Georgia, serif;
+      font-size: 20px;
+      letter-spacing: .08em;
+    }
+    .rule {
+      height: 1px;
+      margin: 31px 0 25px;
+      background: #dedfd4;
+    }
+    .details {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 18px 10px;
+    }
+    .detail-label {
+      margin-bottom: 9px;
+      color: #8b7954;
+      font-size: 10px;
+      letter-spacing: .22em;
+    }
+    .detail-value {
+      color: #34453b;
+      font-size: 13px;
+      line-height: 1.7;
+      word-break: keep-all;
+    }
+    .host {
+      margin-top: 27px;
+      color: #667268;
+      font-size: 12px;
+      letter-spacing: .04em;
+    }
+    .actions {
+      display: grid;
+      gap: 10px;
+      margin-top: 29px;
+    }
+    button {
+      width: 100%;
+      min-height: 48px;
+      border: 1px solid var(--forest);
+      border-radius: 2px;
+      background: var(--forest);
+      color: white;
+      font: inherit;
+      font-size: 13px;
+      letter-spacing: .04em;
+      cursor: pointer;
+    }
+    button.secondary {
+      background: transparent;
+      color: var(--forest);
+    }
+    button:focus-visible { outline: 3px solid #c9b27e; outline-offset: 3px; }
+    .footer {
+      padding: 22px 15px;
+      background: #e9e9df;
+      color: #647064;
+      text-align: center;
+      font-size: 9px;
+      letter-spacing: .2em;
+    }
+    .notice {
+      min-height: 18px;
+      margin-top: 10px;
+      color: #657566;
+      font-size: 11px;
+    }
+    @media (max-width: 360px) {
+      body { padding: 0; background: var(--cream); }
+      .invite { box-shadow: none; }
+      .body { padding-inline: 21px; }
+    }
+  </style>
+</head>
+<body>
+  <main class="invite">
+    <header class="hero">
+      <div class="eyebrow">FORMAL INVITATION</div>
+      <div class="ornament"></div>
+      <p class="years">2026 · 2027</p>
+      <h1>자치기구 회(의)장단<br>이 · 취 임 식</h1>
+      <p class="hero-sub">새로운 시작과 책임의 자리에</p>
+    </header>
+
+    <section class="body">
+      <div class="section-label">THE CEREMONY</div>
+      <h2>초대합니다</h2>
+      <p class="message">
+        한 해의 뜻깊은 마무리와 새로운 출발을 함께하고자 합니다.<br>
+        바쁘시더라도 참석하시어 자리를 빛내 주시면<br>
+        감사하겠습니다.
+      </p>
+
+      <div class="event-date">2026. 12. 11. FRI</div>
+      <div class="event-time">PM 06:00</div>
+
+      <div class="rule"></div>
+
+      <div class="details">
+        <div>
+          <div class="detail-label">DATE & TIME</div>
+          <div class="detail-value">2026년 12월 11일 (금)<br>오후 6시</div>
+        </div>
+        <div>
+          <div class="detail-label">VENUE</div>
+          <div class="detail-value">한라아트홀</div>
+        </div>
+      </div>
+
+      <div class="host">주최　2026·2027 자치기구</div>
+
+      <div class="actions">
+        <button type="button" id="shareButton">초대장 공유하기</button>
+        <button type="button" class="secondary" id="copyButton">초대장 링크 복사</button>
+      </div>
+      <div class="notice" id="notice" role="status" aria-live="polite"></div>
+    </section>
+
+    <footer class="footer">2026 · 2027 STUDENT ORGANIZATION</footer>
+  </main>
+
+  <script>
+    const notice = document.getElementById("notice");
+
+    document.getElementById("shareButton").addEventListener("click", async () => {
+      const shareData = {
+        title: "2026·2027 자치기구 회(의)장단 이·취임식",
+        text: "2026년 12월 11일 금요일 오후 6시, 한라아트홀에서 열리는 이·취임식에 초대합니다.",
+        url: window.location.href
+      };
+
+      if (navigator.share) {
+        try {
+          await navigator.share(shareData);
+        } catch (error) {
+          if (error.name !== "AbortError") {
+            notice.textContent = "공유를 완료하지 못했습니다. 링크 복사를 이용해 주세요.";
+          }
+        }
+      } else {
+        await copyInvitationLink();
+      }
+    });
+
+    async function copyInvitationLink() {
+      try {
+        await navigator.clipboard.writeText(window.location.href);
+        notice.textContent = "초대장 링크를 복사했습니다.";
+      } catch (error) {
+        notice.textContent = "주소창의 링크를 직접 복사해 주세요.";
+      }
+    }
+
+    document.getElementById("copyButton").addEventListener("click", copyInvitationLink);
+  </script>
+</body>
+</html>
