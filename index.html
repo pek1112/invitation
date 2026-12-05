@@ -219,7 +219,7 @@ for(let day=1;day<=totalDays;day++){
  grid.appendChild(el);
 }
 document.getElementById("shareButton").addEventListener("click",async()=>{
- const data={title:"2026·2027 자치기구 회(의)장단 이·취임식",text:"2026년 12월 11일 금요일 오후 6시, 한라아트홀에서 열리는 이·취임식에 초대합니다.",url:location.href};
+ const data={title:"2026·2027학년도 중앙자치기구 이·취임식",text:"2026년 12월 11일 금요일 오후 6시, 한라아트홀에서 열리는 이·취임식에 초대합니다.",url:location.href};
  if(navigator.share){try{await navigator.share(data);}catch(e){if(e.name!=="AbortError")showToast("공유를 완료하지 못했습니다.");}}
  else{copyLink();}
 });
@@ -233,7 +233,7 @@ document.getElementById("calendarButton").addEventListener("click",()=>{
  "BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//2026-2027 Student Organization//Invitation//KO",
  "BEGIN:VEVENT","UID:20261211-1800-invitation@pek1112.github.io",
  "DTSTAMP:20261205T000000Z","DTSTART:20261211T090000Z",
- "SUMMARY:2026·2027 자치기구 회(의)장단 이·취임식",
+ "SUMMARY:2026·2027학년도 중앙자치기구 이·취임식",
  "LOCATION:한라아트홀",
  "DESCRIPTION:2026년 12월 11일 금요일 오후 6시",
  "END:VEVENT","END:VCALENDAR"
